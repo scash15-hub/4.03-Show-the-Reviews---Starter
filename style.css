@@ -1,0 +1,21 @@
+body {
+  background-color: #f7f7f4;
+  color: #1f2a24;
+}
+
+.site-header {
+  background-color: #2f4a3a;
+  color: #ffffff;
+}
+
+.card {
+  border: 1px solid #d9e3da;
+}
+
+.owner-reply {
+  background-color: #eef2ee;
+  border-radius: 6px;
+  padding: 8px 12px;
+  margin-top: 12px;
+  margin-bottom: 0;
+}
